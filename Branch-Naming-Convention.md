@@ -3,14 +3,16 @@
 The main repository will always hold two evergreen branches:
 - master
 - development
+
 The different types of supporting branches we may use are:
 - Chore branches
 - Feature branches
 - Bug branches
 - Release branches
+
 Branches being created should have the following format:
 
-<story type>/<story id>/<3-4 word story description>
+< story type >/< story id >/< 3-4 word story description >
 
 #Example
 
